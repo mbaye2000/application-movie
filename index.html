@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>VibeFlix</title>
+    <link rel="stylesheet" href="stye.css" />
+  </head>
+  <body>
+    <header id="header-vibeflix" class="site-header">
+      <h1>VibeFlix</h1>
+    </header>
+
+    <!-- Navigation genres -->
+    <nav
+      id="genre-nav"
+      class="genre-nav"
+      role="navigation"
+      aria-label="Genres de films"
+    >
+      <div class="genre-nav-container">
+        <button id="genre-all" class="genre-btn active" data-genre="all">
+          Tous
+        </button>
+        <button id="genre-action" class="genre-btn" data-genre="action">
+          Action
+        </button>
+        <button id="genre-romance" class="genre-btn" data-genre="romance">
+          Romance
+        </button>
+        <button id="genre-sci-fi" class="genre-btn" data-genre="sci-fi">
+          Science-Fiction
+        </button>
+        <button id="genre-thriller" class="genre-btn" data-genre="thriller">
+          Thriller
+        </button>
+        <button id="genre-drama" class="genre-btn" data-genre="drama">
+          Drame
+        </button>
+      </div>
+    </nav>
+
+    <main class="container">
+      <section class="search-bar">
+        <input
+          id="search-input"
+          type="search"
+          placeholder="Rechercher des films..."
+          aria-label="Rechercher des films"
+        />
+        <button id="search-button" aria-label="Lancer la recherche">🔍</button>
+      </section>
+
+      <section id="movies-grid" class="movies-grid" aria-live="polite">
+        <article
+          class="movie-card"
+          id="movie-1"
+          data-title="Inception"
+          data-genre="sci-fi action"
+          tabindex="0"
+          role="button"
+          aria-pressed="false"
+        >
+          <img
+            src="https://cdn.pixabay.com/photo/2016/11/15/07/09/photo-manipulation-1825450_1280.jpg"
+            alt=""
+          />
+          <div class="movie-info">
+            <h3 class="movie-title">Inception</h3>
+            <div class="movie-rating" id="rating-1">8.8</div>
+          </div>
+        </article>
+
+        <article
+          class="movie-card"
+          id="movie-2"
+          data-title="Interstellar"
+          data-genre="sci-fi drama"
+          tabindex="0"
+          role="button"
+          aria-pressed="false"
+        >
+          <img
+            src="https://cdn.pixabay.com/photo/2021/02/03/17/38/baby-5978757_1280.jpg"
+            alt=""
+          />
+          <div class="movie-info">
+            <h3 class="movie-title">Interstellar</h3>
+            <div class="movie-rating" id="rating-2">8.6</div>
+          </div>
+        </article>
+
+        <article
+          class="movie-card"
+          id="movie-3"
+          data-title="Parasite"
+          data-genre="thriller drama"
+          tabindex="0"
+          role="button"
+          aria-pressed="false"
+        >
+          <img
+            src="https://cdn.pixabay.com/photo/2020/06/28/14/40/world-war-z-5349533_1280.jpg"
+            alt=""
+          />
+          <div class="movie-info">
+            <h3 class="movie-title">Parasite</h3>
+            <div class="movie-rating" id="rating-3">8.6</div>
+          </div>
+        </article>
+
+        <article
+          class="movie-card"
+          id="movie-4"
+          data-title="The Dark Knight"
+          data-genre="action thriller"
+          tabindex="0"
+          role="button"
+          aria-pressed="false"
+        >
+          <img
+            src="https://cdn.pixabay.com/photo/2021/02/04/13/33/skull-5981368_1280.png"
+            alt="Affiche The Dark Knight"
+          />
+          <div class="movie-info">
+            <h3 class="movie-title">The Dark Knight</h3>
+            <div class="movie-rating" id="rating-4">9.0</div>
+          </div>
+        </article>
+
+        <article
+          class="movie-card"
+          id="movie-5"
+          data-title="La La Land"
+          data-genre="romance drama"
+          tabindex="0"
+          role="button"
+          aria-pressed="false"
+        >
+          <img
+            src="https://cdn.pixabay.com/photo/2023/08/21/13/47/man-8204407_1280.png"
+            alt="Affiche La La Land"
+          />
+          <div class="movie-info">
+            <h3 class="movie-title">La La Land</h3>
+            <div class="movie-rating" id="rating-5">8.0</div>
+          </div>
+        </article>
+
+        <article
+          class="movie-card"
+          id="movie-6"
+          data-title="Fight Club"
+          data-genre="action thriller"
+          tabindex="0"
+          role="button"
+          aria-pressed="false"
+        >
+          <img
+            src="https://cdn.pixabay.com/photo/2024/04/06/15/10/ai-generated-8679459_1280.jpg"
+            alt="Affiche Fight Club"
+          />
+          <div class="movie-info">
+            <h3 class="movie-title">Fight Club</h3>
+            <div class="movie-rating" id="rating-6">8.8</div>
+          </div>
+        </article>
+
+        <article
+          class="movie-card"
+          id="movie-7"
+          data-title="Amélie"
+          data-genre="romance drama"
+          tabindex="0"
+          role="button"
+          aria-pressed="false"
+        >
+          <img
+            src="https://cdn.pixabay.com/photo/2023/12/26/17/38/ai-generated-8470715_1280.png"
+            alt="Affiche Amélie"
+          />
+          <div class="movie-info">
+            <h3 class="movie-title">Amélie</h3>
+            <div class="movie-rating" id="rating-7">8.3</div>
+          </div>
+        </article>
+
+        <article
+          class="movie-card"
+          id="movie-8"
+          data-title="The Matrix"
+          data-genre="sci-fi action"
+          tabindex="0"
+          role="button"
+          aria-pressed="false"
+        >
+          <img
+            src="https://cdn.pixabay.com/photo/2024/08/19/06/39/ai-generated-8979903_1280.png"
+            alt="Affiche The Matrix"
+          />
+          <div class="movie-info">
+            <h3 class="movie-title">The Matrix</h3>
+            <div class="movie-rating" id="rating-8">8.7</div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- Modal détail du film -->
+    <div
+      id="movie-modal"
+      class="modal"
+      role="dialog"
+      aria-hidden="true"
+      aria-labelledby="modal-title"
+    >
+      <div class="modal-overlay"></div>
+      <div class="modal-content">
+        <button id="modal-close" class="modal-close" aria-label="Fermer">
+          ✕
+        </button>
+
+        <div class="modal-body">
+          <div class="modal-image-container">
+            <img id="modal-image" src="" alt="Affiche du film" />
+          </div>
+
+          <div class="modal-info">
+            <h2 id="modal-title" class="modal-movie-title"></h2>
+            <div class="modal-rating-section">
+              <span class="label">Note :</span>
+              <span id="modal-rating" class="modal-rating"></span>
+            </div>
+
+            <div class="modal-subscription">
+              <h3>Abonnement</h3>
+              <div class="subscription-item">
+                <span class="label">Prix :</span>
+                <span id="modal-price" class="price">9.99 €</span>
+              </div>
+              <div class="subscription-item">
+                <span class="label">Date d'expiration :</span>
+                <span id="modal-expiry" class="expiry-date"></span>
+              </div>
+            </div>
+
+            <div class="modal-actions">
+              <button
+                id="like-button"
+                class="btn btn-like"
+                aria-label="Aimer ce film"
+              >
+                <span class="like-icon">♡</span> Aimer
+              </button>
+              <button
+                id="add-to-cart"
+                class="btn btn-cart"
+                aria-label="Ajouter au panier"
+              >
+                <span class="cart-icon">🛒</span> Ajouter au panier
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="site-footer" class="site-footer">
+      <div class="footer-container">
+        <div class="footer-section">
+          <h3 id="footer-about-title">À propos</h3>
+          <ul>
+            <li><a href="#" id="footer-about-link">À propos de VibeFlix</a></li>
+            <li><a href="#" id="footer-jobs-link">Rejoignez-nous</a></li>
+            <li><a href="#" id="footer-press-link">Centre de presse</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3 id="footer-help-title">Aide</h3>
+          <ul>
+            <li><a href="#" id="footer-contact-link">Nous contacter</a></li>
+            <li><a href="#" id="footer-faq-link">FAQ</a></li>
+            <li><a href="#" id="footer-support-link">Support</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3 id="footer-legal-title">Légal</h3>
+          <ul>
+            <li>
+              <a href="#" id="footer-terms-link">Conditions d'utilisation</a>
+            </li>
+            <li>
+              <a href="#" id="footer-privacy-link"
+                >Politique de confidentialité</a
+              >
+            </li>
+            <li>
+              <a href="#" id="footer-cookies-link">Préférences cookies</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3 id="footer-social-title">Suivez-nous</h3>
+          <div class="social-links">
+            <a
+              href="#"
+              id="footer-facebook"
+              class="social-link"
+              aria-label="Facebook"
+              >f</a
+            >
+            <a
+              href="#"
+              id="footer-twitter"
+              class="social-link"
+              aria-label="Twitter"
+              >𝕏</a
+            >
+            <a
+              href="#"
+              id="footer-instagram"
+              class="social-link"
+              aria-label="Instagram"
+              >📷</a
+            >
+            <a
+              href="#"
+              id="footer-youtube"
+              class="social-link"
+              aria-label="YouTube"
+              >▶</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p id="footer-copyright">&copy; 2025 VibeFlix. Tous droits réservés.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
